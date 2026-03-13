@@ -1,1 +1,1 @@
-Login module functionality placeholder added.
+Username/password validation logic to be implemented.
